@@ -1,0 +1,2 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L4,s01f13,18476,Bus,BinhNT,DieuNH,2,E1,chinh,co,T,"Gán nhầm lớp Car cho xe buýt (12.98x3.90x3.76m); đã đổi sang Bus"
