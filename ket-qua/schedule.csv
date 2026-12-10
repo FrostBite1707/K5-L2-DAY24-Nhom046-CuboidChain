@@ -1,0 +1,6 @@
+lat,frames,T,K1,K2
+L1,s02f24 s04f20 s01f02 s03f28 s04f58 s03f57,HieuNM,PhiLV,TuongLD
+L2,s03f22 s03f49 s03f56 s03f37 s01f26 s02f00,PhiLV,TuongLD,BinhNT
+L3,s03f34 s03f19 s01f32 s01f08 s03f05 s04f10,TuongLD,BinhNT,DieuNH
+L4,s03f30 s02f48 s03f31 s02f44 s01f13 s02f31,BinhNT,DieuNH,HieuNM
+L5,s05f16 s01f55 s05f45 s02f13 s01f29 s05f38,DieuNH,HieuNM,PhiLV
