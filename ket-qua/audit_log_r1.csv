@@ -1,2 +1,11 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
-1,L4,s01f13,18476,Bus,BinhNT,DieuNH,2,E1,chinh,co,T,"Gán nhầm lớp Car cho xe buýt (12.98x3.90x3.76m); đã đổi sang Bus"
+1,L4,s01f13,,Car,BinhNT,DieuNH,2,E5,nang,1,T,Bo sot Car trong 50m da bo sung them
+1,L4,s01f13,,Car,BinhNT,DieuNH,2,E5,nang,1,T,Bo sot Car trong 50m da bo sung them
+1,L4,s02f31,,Car,BinhNT,DieuNH,2,E5,nang,1,T,Bo sot Car trong 50m da bo sung them
+1,L4,s02f31,,Car,BinhNT,DieuNH,2,E5,nang,1,T,Bo sot Car trong 50m da bo sung them
+1,L4,s02f44,,Pedestrian,BinhNT,DieuNH,2,E5,nang,1,T,Bo sot Pedestrian trong 50m da bo sung them
+1,L4,s02f44,,Pedestrian,BinhNT,DieuNH,2,E5,nang,1,T,Bo sot Pedestrian trong 50m da bo sung them
+1,L4,s01f13,18476,Bus,BinhNT,DieuNH,2,E1,nang,1,T,Sua lop/occluded tu Car(0) sang Bus(0)
+1,L4,s01f13,,Car,BinhNT,HieuNM,3,E5,nang,1,T,K2 bo sung Car bi sot
+1,L4,s02f31,,Car,BinhNT,HieuNM,3,E5,nang,1,T,K2 bo sung Car bi sot
+1,L4,s02f31,,Car,BinhNT,HieuNM,3,E5,nang,1,T,K2 bo sung Car bi sot
