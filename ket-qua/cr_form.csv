@@ -1,0 +1,4 @@
+de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
+CR-01,R05,s01f13 / s02f31 / s02f44,"Xóa hộp rỗng và thêm hộp sót rõ trong <=50m","Quét bắt buộc theo lưới 4 góc phần tư trong <=50m cho cả Car và Pedestrian trước khi lưu T","audit_log_r1.csv ghi nhận 9/10 lỗi là E5 (6 ca K1 bắt, 3 ca K2 bắt) trên L4",da_duyet,PhiLV
+CR-02,R01,s01f13,"Chọn 1 trong 5 lớp chuẩn theo ảnh camera","Với vật thể dài >=10m và cao >=3m, đối chiếu kích thước chuẩn Bus/Truck trước khi giữ nhãn Car của pre-label","s01f13 box Bus (12.98x3.90x3.76m) bị pre-label/T giữ nhầm thành Car (E1)",da_duyet,PhiLV
+CR-03,R02,L1-L5 (77 cờ checks.py),"Đáy hộp |z - h/2 - z_ground| <= 0.20m","Chạy cổng QC checks.py trước khi chuyền lượt để rà lại các cờ E2/E3/E6 trên T và K1","checks.py phát hiện 77 cờ trên 334 cuboid r1_*_T (L1:18, L2:20, L3:15, L4:6, L5:18)",da_duyet,PhiLV

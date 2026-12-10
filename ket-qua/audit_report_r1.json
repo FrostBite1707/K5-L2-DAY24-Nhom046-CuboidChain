@@ -1,0 +1,21 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "BinhNT",
+      "ma_loi": "E1",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "BinhNT",
+      "ma_loi": "E5",
+      "so_loi": 9
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "DieuNH",
+      "ma_loi": "E5",
+      "so_loi": 3
+    }
+  ]
+}
