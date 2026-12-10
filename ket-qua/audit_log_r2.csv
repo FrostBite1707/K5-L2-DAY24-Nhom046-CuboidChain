@@ -1,1 +1,4 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L2,s03f37,744,Car,PhiLV,BinhNT,2,E2,chinh,1,T,"Ha day hop xuong mat duong (z tu -0.8073 xuong -1.0706 m, lech 0.26 m > 0.20 m)",0
+2,L2,s03f37,745,Cyclist,PhiLV,BinhNT,2,E2,chinh,1,T,"Ha day hop xuong mat duong (z tu -0.6385 xuong -0.8635 m, lech 0.23 m > 0.20 m)",0
+2,L2,s03f49,759,Cyclist,PhiLV,BinhNT,2,E2,chinh,1,T,"Ha day hop xuong mat duong (z tu -0.7239 xuong -0.9597 m, lech 0.24 m > 0.20 m)",0
